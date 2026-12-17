@@ -8,8 +8,8 @@ import asyncio
 from asyncio
 import aiohttp
 from aiohttp
-import websockets
-from websockets
+import websocket
+from websocket
 import httpx
 from httpx
 import grequests
@@ -44,3 +44,7 @@ import zmq
 from zmq
 import gevent
 from gevent
+import dns.resolver
+from dns.resolver
+import socketio
+from socketio
