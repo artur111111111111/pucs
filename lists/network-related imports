@@ -28,3 +28,9 @@ import smtplib
 from smtplib
 import paho.mqtt
 from paho.mqtt
+import rdpy
+from rdpy
+import vncdotool
+from vncdotool
+import stem
+from stem
