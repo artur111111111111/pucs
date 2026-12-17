@@ -3,11 +3,10 @@ import sys
 
 
 def function(source, file_path):
-  file_name = file_path.split('/')[1]
   checks = open(file_path, 'r').readlines()
   for check in checks:
     if check in source:
-      print(file_name, check)
+      print(f'[{file_path.name}]: {check}')
 
 
 source = open(sys.argv[1], 'r').read()
