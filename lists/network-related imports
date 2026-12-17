@@ -4,3 +4,15 @@ import requests
 from requests
 import urllib
 from urllib
+import asyncio
+from asyncio
+import aiohttp
+from aiohttp
+import websockets
+from websockets
+import httpx
+from httpx
+import grequests
+from grequests
+import http.client
+from http.client
