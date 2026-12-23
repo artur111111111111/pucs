@@ -7,7 +7,9 @@ from flask
 __import__('fastapi')
 import fastapi
 from fastapi
+__import__('starlette.applications')
 import starlette.applications
 from starlette.applications
+__import__('bottle')
 import bottle
 from bottle
