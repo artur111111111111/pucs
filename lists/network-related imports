@@ -14,10 +14,6 @@ __import__("grpcio")
 __import__('grpcio')
 import grpcio
 from grpcio
-__import__("smtplib")
-__import__('smtplib')
-import smtplib
-from smtplib
 __import__("paho.mqtt")
 __import__('paho.mqtt')
 import paho.mqtt
