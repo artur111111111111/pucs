@@ -25,33 +25,48 @@ from grequests
 __import__('http.client')
 import http.client
 from http.client
+__import__('grpcio')
 import grpcio
 from grpcio
+__import__('ftplib')
 import ftplib
 from ftplib
+__import__('smtplib')
 import smtplib
 from smtplib
+__import__('paho.mqtt')
 import paho.mqtt
 from paho.mqtt
+__import__('rdpy')
 import rdpy
 from rdpy
+__import__('vncdotool')
 import vncdotool
 from vncdotool
+__import__('stem')
 import stem
 from stem
+__import__('twisted.internet')
 import twisted.internet
 from twisted.internet
+__import__('trio')
 import trio
 from trio
+__import__('anyio')
 import anyio
 from anyio
+__import__('zmq')
 import zmq
 from zmq
+__import__('gevent')
 import gevent
 from gevent
+__import__('dns.resolver')
 import dns.resolver
 from dns.resolver
+__import__('socketio')
 import socketio
 from socketio
+__import__('pika')
 import pika
 from pika
