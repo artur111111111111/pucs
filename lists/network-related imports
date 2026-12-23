@@ -40,9 +40,6 @@ from paho.mqtt
 __import__('rdpy')
 import rdpy
 from rdpy
-__import__('vncdotool')
-import vncdotool
-from vncdotool
 __import__('stem')
 import stem
 from stem
