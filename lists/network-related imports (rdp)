@@ -1,1 +1,3 @@
-
+__import__('rdpy')
+import rdpy
+from rdpy
