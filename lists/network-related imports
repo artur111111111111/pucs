@@ -7,9 +7,6 @@ from asyncio
 __import__('websocket')
 import websocket
 from websocket
-__import__('http.client')
-import http.client
-from http.client
 __import__('grpcio')
 import grpcio
 from grpcio
