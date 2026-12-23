@@ -5,4 +5,5 @@ The script searches the specified text file for code snippets listed in the file
 
 search:
 -> functions to execute code
+
 -> network-related imports
