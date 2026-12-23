@@ -1,6 +1,8 @@
+__import__("paramiko")
 __import__('paramiko')
 import paramiko
 from paramiko
+__import__("asyncssh")
 __import__('asyncssh')
 import asyncssh
 from asyncssh
