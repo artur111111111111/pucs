@@ -1,1 +1,3 @@
-
+__import__('requests')
+import requests
+from requests
