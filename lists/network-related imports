@@ -16,8 +16,6 @@ import grequests
 from grequests
 import http.client
 from http.client
-import paramiko
-from paramiko
 import asyncssh
 from asyncssh
 import grpcio
