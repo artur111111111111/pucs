@@ -1,9 +1,6 @@
 __import__('socket')
 import socket
 from socket
-__import__('requests')
-import requests
-from requests
 __import__('urllib')
 import urllib
 from urllib
