@@ -1,8 +1,12 @@
+__import__('aiogram')
 import aiogram
 from aiogram
+__import__('telegram')
 import telegram
 from telegram
+__import__('telethon')
 import telethon
 from telethon
+__import__('telebot')
 import telebot
 from telebot
