@@ -18,3 +18,7 @@ __import__("hikari")
 __import__('hikari')
 import hikari
 from hikari
+__import__("interactions")
+__import__('interactions')
+import interactions
+from interactions
