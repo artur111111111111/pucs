@@ -1,0 +1,12 @@
+__import__("smtplib")
+__import__('smtplib')
+import smtplib
+from smtplib
+__import__("aiosmtplib")
+__import__('aiosmtplib')
+import aiosmtplib
+from aiosmtplib
+__import__("yagmail")
+__import__('yagmail')
+import yagmail
+from yagmail
