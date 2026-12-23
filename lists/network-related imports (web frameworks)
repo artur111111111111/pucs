@@ -1,15 +1,20 @@
+__import__("django.http")
 __import__('django.http')
 import django.http
 from django.http
+__import__("flask")
 __import__('flask')
 import flask
 from flask
+__import__("fastapi")
 __import__('fastapi')
 import fastapi
 from fastapi
+__import__("starlette.applications")
 __import__('starlette.applications')
 import starlette.applications
 from starlette.applications
+__import__("bottle")
 __import__('bottle')
 import bottle
 from bottle
