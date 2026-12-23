@@ -1,13 +1,19 @@
+__import__('socket')
 import socket
 from socket
+__import__('requests')
 import requests
 from requests
+__import__('urllib')
 import urllib
 from urllib
+__import__('asyncio')
 import asyncio
 from asyncio
+__import__('aiohttp')
 import aiohttp
 from aiohttp
+__import__('websocket')
 import websocket
 from websocket
 import httpx
