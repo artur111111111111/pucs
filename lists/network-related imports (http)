@@ -5,3 +5,6 @@ __import__('urllib')
 __import__('urllib3')
 import urllib
 from urllib
+__import__('aiohttp')
+import aiohttp
+from aiohttp
