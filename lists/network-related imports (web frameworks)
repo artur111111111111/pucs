@@ -1,6 +1,7 @@
 __import__('django.http')
 import django.http
 from django.http
+__import__('flask')
 import flask
 from flask
 import fastapi
