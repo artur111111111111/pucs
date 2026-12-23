@@ -22,6 +22,7 @@ from httpx
 __import__('grequests')
 import grequests
 from grequests
+__import__('http.client')
 import http.client
 from http.client
 import grpcio
