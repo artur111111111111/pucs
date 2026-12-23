@@ -1,0 +1,20 @@
+__import__("discord")
+__import__('discord')
+import discord
+from discord
+__import__("discord.ext")
+__import__('discord.ext')
+import discord.ext
+from discord.ext
+__import__("disnake")
+__import__('disnake')
+import disnake
+from disnake
+__import__("nextcord")
+__import__('nextcord')
+import nextcord
+from nextcord
+__import__("hikari")
+__import__('hikari')
+import hikari
+from hikari
