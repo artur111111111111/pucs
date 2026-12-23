@@ -37,9 +37,6 @@ from smtplib
 __import__('paho.mqtt')
 import paho.mqtt
 from paho.mqtt
-__import__('rdpy')
-import rdpy
-from rdpy
 __import__('stem')
 import stem
 from stem
