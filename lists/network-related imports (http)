@@ -1,3 +1,7 @@
 __import__('requests')
 import requests
 from requests
+__import__('urllib')
+__import__('urllib3')
+import urllib
+from urllib
