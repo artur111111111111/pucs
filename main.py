@@ -2,7 +2,7 @@ from pathlib import Path
 import sys
 
 
-def function(source, file_path):
+def print_matching_checks(source, file_path):
   checks = open(file_path, 'r').readlines()
   for check in checks:
     if check in source:
@@ -15,4 +15,4 @@ source = open(sys.argv[1], 'r').read()
 if __name__ == '__main__':
   for file_path in Path("lists").iterdir():
     if file_path.is_file():
-      function(source, file_path)
+      print_matching_checks(source, file_path)
