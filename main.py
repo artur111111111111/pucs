@@ -1,6 +1,8 @@
 from pathlib import Path
 import sys
 
+class file:
+  pass
 class pucs:
   def print_matching_checks(source, file_path):
     checks = open(file_path, 'r').readlines()
